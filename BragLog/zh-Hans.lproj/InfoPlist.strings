@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "工作成果日志";
+"NSCameraUsageDescription" = "仅当你为成果拍摄照片时使用相机。";
+"NSMicrophoneUsageDescription" = "只在你用语音记成果时使用麦克风，录音不保存。";
+"NSSpeechRecognitionUsageDescription" = "把你说的话转成文字记成果，支持的机型在本机处理。";

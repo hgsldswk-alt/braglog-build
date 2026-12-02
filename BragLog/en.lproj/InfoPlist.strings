@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "Brag Log";
+"NSCameraUsageDescription" = "Use the camera to attach evidence to a work win.";
+"NSMicrophoneUsageDescription" = "Use the microphone to dictate a work win. Audio is not saved.";
+"NSSpeechRecognitionUsageDescription" = "Turn your voice into text for a work win. On supported iPhones this happens on the device.";
